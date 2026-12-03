@@ -1,5 +1,10 @@
 # Telco Exposure & Programmability (TEP) API
 
+> [!NOTE]
+> Part of **TEP (Telco Exposure & Programmability)**, which exposes 5G cores to applications through standard [CAMARA](https://camaraproject.org/) APIs. Start with the **[TEP documentation](https://p-net-emerging-networks-verticals.github.io/tep-architecture/)**: what TEP is, how its repositories fit together, and how to deploy it.
+>
+> This repository holds the **TEP contract**, the API between the CAMARA services and each core's element manager. See [The TEP contract](https://p-net-emerging-networks-verticals.github.io/tep-architecture/tep-contract/).
+
 The contract of the TEP API: the OpenAPI specification that every TEP element manager
 serves and every TEP client is generated from.
 
